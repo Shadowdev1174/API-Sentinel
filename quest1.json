@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Bjqhtrj yt mdujwxpnqq!",
+    "shift": 10,
+    "choices": [
+      "Beware of phishing!",
+      "Ignore this message",
+      "Your password will be hacked.",
+      "Data breach detected"
+    ],
+    "correct_answer": "Beware of phishing!"
+  },
+  {
+    "id": 2,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Nbx xjqjsy fqum uwnym ymnx rfpjwj!",
+    "shift": 5,
+    "choices": [
+      "Your system will be hacked!",
+      "Update your antivirus now!",
+      "You have a virus.",
+      "The server is offline!"
+    ],
+    "correct_answer": "Update your antivirus now!"
+  },
+  {
+    "id": 3,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Uifsf jt b gspn b dpef! Cvtu! Dpotjtut jt bqqspvtf!",
+    "shift": 1,
+    "choices": [
+      "There is a form of a code!",
+      "I found the source of the virus!",
+      "The server is corrupt.",
+      "The message is a fake."
+    ],
+    "correct_answer": "There is a form of a code!"
+  },
+  {
+    "id": 4,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Nxyzj xjsyjshj fsi ymj wjfi ymnx xjhwjy nx f xtrj!",
+    "shift": 5,
+    "choices": [
+      "Attack phishing and the read this cipher is a trap!",
+      "Attack phishing and the read this cipher is a test!",
+      "Your credentials are at risk!",
+      "Delete this email now!"
+    ],
+    "correct_answer": "Attack phishing and the read this cipher is a trap!"
+  },
+  {
+    "id": 5,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Mnxy xjsyjshj nx b rtsj rfpjxynsl fsi ymj qnpjx sty dtz uqfx!",
+    "shift": 5,
+    "choices": [
+      "This message is a money-making scheme.",
+      "This phishing is a only successful and the killer now was point!",
+      "The message contains malware.",
+      "This is a legitimate message."
+    ],
+    "correct_answer": "This message is a money-making scheme."
+  },
+  {
+    "id": 6,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Cnlo zqjy zqjy hzfyjwduynts qdtz uqfx yt ymnx nsyfwduynts qtsl!",
+    "shift": 5,
+    "choices": [
+      "Help! The network is compromised!",
+      "The system is down.",
+      "Help move move security around now to this important plan!",
+      "Check your firewall settings!"
+    ],
+    "correct_answer": "Help! The network is compromised!"
+  },
+  {
+    "id": 7,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Mfw hnumjw nx yt ns ymj yzxyqj rtsym tk ymj syfxym tk ymj wzfwduynts!",
+    "shift": 5,
+    "choices": [
+      "The server is now in maintenance mode.",
+      "Had taken is to in the secret point of the plugin of the system!",
+      "The firewall is compromised!",
+      "The password is in the log files."
+    ],
+    "correct_answer": "The firewall is compromised!"
+  },
+  {
+    "id": 8,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Zsyzyj hnumjw kfqj f xjm kyfwq ymj nsfsi xjhwjy ns gj knsi!",
+    "shift": 5,
+    "choices": [
+      "World taken open a cut sure the ankle cipher is by path!",
+      "This is a warning about a trojan.",
+      "The security breach is from inside!",
+      "The firewall is a fake."
+    ],
+    "correct_answer": "The security breach is from inside!"
+  },
+  {
+    "id": 9,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Sthqfd ufxxfs yt f xyt ymj xjwym nx f gwtbs ktw ymj rfpjwj nx fsi ymj rfpjwj ns ymnx f sihyji dtz ymj xjsyjshj!",
+    "shift": 5,
+    "choices": [
+      "Longsec phrase to a put the reach is a trust for the point is and the point in this a clever was the cipher!",
+      "This is a complex encrypted phrase.",
+      "A long cipher key has been compromised!",
+      "The server is under a DDoS attack."
+    ],
+    "correct_answer": "A long cipher key has been compromised!"
+  },
+  {
+    "id": 10,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Tzwd gzyji ymtc hnumjw hnumjw knsi xyjhwj tzsi qnkj gwtbs",
+    "shift": 5,
+    "choices": [
+      "Open club this taken taken your ankle push like plan trust",
+      "Find the hidden password in the code.",
+      "Change your password immediately.",
+      "This is a fake alert."
+    ],
+    "correct_answer": "Find the hidden password in the code."
+  },
+  {
+    "id": 11,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Fwfsyj fsi yzxyqj nx fsi gjktwjr fsi ts ymj xnsijw fujw tk fsi rtsyr",
+    "shift": 5,
+    "choices": [
+      "Attack and secret is and defend and on the phone side of and night",
+      "I need to decrypt this message.",
+      "This email is a phishing attempt.",
+      "The message contains a hidden warning."
+    ],
+    "correct_answer": "This email is a phishing attempt."
+  },
+  {
+    "id": 12,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Wjfi ymnx fqum qtb fsi xjsyjshj wjfwduynts gzyj fsi rjxxfwduynts",
+    "shift": 5,
+    "choices": [
+      "Read this phishing plan and security management.",
+      "Read this plan not and phishing planning open and management",
+      "The server logs have been deleted.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Read this phishing plan and security management."
+  },
+  {
+    "id": 13,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Lwtw xd knsi ymj kzwj qfb fwjxzx",
+    "shift": 5,
+    "choices": [
+      "Hold at gate the plan over setup",
+      "Grow so find the file new about.",
+      "Wait for the next instruction.",
+      "The system has been compromised."
+    ],
+    "correct_answer": "Grow so find the file new about."
+  },
+  {
+    "id": 14,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Gwtbs gzyji fsi xjqjqj tk fsi ruwjx",
+    "shift": 5,
+    "choices": [
+      "Plans open and secret of and phone",
+      "Grown but and select of and phone.",
+      "The server is offline.",
+      "The message is a phishing scam."
+    ],
+    "correct_answer": "Grown but and select of and phone."
+  },
+  {
+    "id": 15,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Xjw hnumjw dtz xywzy xjhtsi fsi rjsy ymj nsfj qnkj ymj f xtrj",
+    "shift": 5,
+    "choices": [
+      "Cut taken was water know and night the help like the a test",
+      "The server is under attack!",
+      "The code is a secret message.",
+      "The firewall is compromised."
+    ],
+    "correct_answer": "The server is under attack!"
+  },
+  {
+    "id": 16,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Fsi rjxxfwduynts lwtw hnumjw dtz uwtzy yt ns ymj wduynts",
+    "shift": 5,
+    "choices": [
+      "And management hold taken was point to in the plan",
+      "And management grow taken was point to in the plan.",
+      "The server is being remotely controlled.",
+      "The network is under a DDoS attack."
+    ],
+    "correct_answer": "And management grow taken was point to in the plan."
+  },
+  {
+    "id": 17,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Rjxxfwduynts xjsyjshj qnpjx sty dtz dtzw ymtw rtsym fwd hzxyfqq",
+    "shift": 5,
+    "choices": [
+      "Management phishing killer now was was past this point put access",
+      "Management phishing killer now was was past this point put access.",
+      "The message is a phishing scam.",
+      "The network has been breached."
+    ],
+    "correct_answer": "The message is a phishing scam."
+  },
+  {
+    "id": 18,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Jshwduynts fqq fsi rtwp qnkj jshwduynts gjktwjr",
+    "shift": 5,
+    "choices": [
+      "Planning all and open like planning defend",
+      "Encryption all and work like encryption before.",
+      "The server is under a DDoS attack.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Encryption all and work like encryption before."
+  },
+  {
+    "id": 19,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Rtsym dtz uwtzy hnumjw dtz f xtrj fyt wzfxx ymnx dtzw gjktwjr",
+    "shift": 5,
+    "choices": [
+      "Point was point taken was a test but sure this plan defend",
+      "The encrypted message is a decoy.",
+      "The server is being remotely controlled.",
+      "The network has been breached."
+    ],
+    "correct_answer": "The encrypted message is a decoy."
+  },
+  {
+    "id": 20,
+    "scenario": "Scenario 1",
+    "from": "security-alert@cyberguard.com",
+    "encrypted_message": "Tzy tk ymj hfjxfw f yfxp dtz qnpjx sty uwjx uzwhmnhm",
+    "shift": 5,
+    "choices": [
+      "Pay of the garden a sure was killer now open password",
+      "Out of the caesar a task you like not what you need.",
+      "The server is being remotely controlled.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Out of the caesar a task you like not what you need."
+  }
+]
