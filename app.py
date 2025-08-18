@@ -34,17 +34,7 @@ def load_questions_for_quest(quest_id):
 
 @app.route('/api/questions/<int:quest_id>', methods=['GET'])
 def get_random_question(quest_id):
-    """
-    API endpoint to get a single random question for a given quest ID.
-    The API expects the quest ID as an integer in the URL.
-    
-    Example usage:
-    - GET /api/questions/1 (for quest 1)
-    - GET /api/questions/2 (for quest 2)
-    
-    The API will select one random question from the list of questions
-    and return it as a JSON object.
-    """
+
     # Load all questions for the specified quest.
     all_questions = load_questions_for_quest(quest_id)
     
