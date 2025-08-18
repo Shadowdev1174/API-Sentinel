@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Xywnj tk qjjs qtsl!",
+    "shift": 5,
+    "choices": [
+      "The network is down.",
+      "The server is offline.",
+      "You have a virus.",
+      "Secure the main frame!"
+    ],
+    "correct_answer": "Secure the main frame!"
+  },
+  {
+    "id": 2,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Jt bqjy dtz mdujwxpnqq!",
+    "shift": 5,
+    "choices": [
+      "The network is being breached.",
+      "Don't wait for your password!",
+      "The server is being hacked.",
+      "Change your password now!"
+    ],
+    "correct_answer": "Don't wait for your password!"
+  },
+  {
+    "id": 3,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Wjfi ymnx hnumjw fsi rjsy",
+    "shift": 5,
+    "choices": [
+      "Read this cipher and key.",
+      "The server has a problem.",
+      "The message is a fake.",
+      "The server logs are deleted."
+    ],
+    "correct_answer": "Read this cipher and key."
+  },
+  {
+    "id": 4,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Ymj qnkj nx f xjt qnkj!",
+    "shift": 5,
+    "choices": [
+      "The server is a secret.",
+      "The key is a secret.",
+      "The log is a secret key!",
+      "The code is a secret."
+    ],
+    "correct_answer": "The log is a secret key!"
+  },
+  {
+    "id": 5,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Ifl gjktwjr yzxyqj!",
+    "shift": 10,
+    "choices": [
+      "The network is offline.",
+      "Your password is weak.",
+      "Check the firewall.",
+      "Set up security now!"
+    ],
+    "correct_answer": "Set up security now!"
+  },
+  {
+    "id": 6,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Wduynts jx yzxyqj nsyfwduynts!",
+    "shift": 5,
+    "choices": [
+      "Plan the security now.",
+      "The network is offline.",
+      "Wait for the next instruction.",
+      "Attack the firewall now!"
+    ],
+    "correct_answer": "Attack the firewall now!"
+  },
+  {
+    "id": 7,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Wduynts xjsyjshj qnpjx yzxyqj",
+    "shift": 5,
+    "choices": [
+      "The server logs have been deleted.",
+      "The server is under a DDoS attack.",
+      "Phishing attacks are common.",
+      "Phishing schemes kill people."
+    ],
+    "correct_answer": "Phishing schemes kill people."
+  },
+  {
+    "id": 8,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Tzwd hnumjw uwnym",
+    "shift": 5,
+    "choices": [
+      "Open your code.",
+      "This is a malware.",
+      "Change your password.",
+      "Your system is hacked."
+    ],
+    "correct_answer": "Open your code."
+  },
+  {
+    "id": 9,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Uwtw hnumjw dtz knsi!",
+    "shift": 5,
+    "choices": [
+      "Before this code is found!",
+      "Before your system is hacked!",
+      "Before your password is stolen!",
+      "Before this cipher is read!"
+    ],
+    "correct_answer": "Before this cipher is read!"
+  },
+  {
+    "id": 10,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Wjfi ymnx hnumjw fsi rjxxfwduynts",
+    "shift": 5,
+    "choices": [
+      "Read this cipher and phishing.",
+      "The system is down.",
+      "The server is offline.",
+      "The message is a fake."
+    ],
+    "correct_answer": "Read this cipher and phishing."
+  },
+  {
+    "id": 11,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Hnumjw dtz bjyji rtsym fwd hzxyfqq",
+    "shift": 5,
+    "choices": [
+      "Cipher was waited the past a month access.",
+      "The network has been breached.",
+      "The server is under a DDoS attack.",
+      "The password is in the log files."
+    ],
+    "correct_answer": "Cipher was waited the past a month access."
+  },
+  {
+    "id": 12,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Tzy tk ymj xnsijw fujw tk dtzw rjsy",
+    "shift": 5,
+    "choices": [
+      "Out of the phone side of your key.",
+      "This is a phishing attempt.",
+      "The firewall is a fake.",
+      "The server logs are deleted."
+    ],
+    "correct_answer": "Out of the phone side of your key."
+  },
+  {
+    "id": 13,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Gwtwnj tk dtzw bzts hnumjw",
+    "shift": 5,
+    "choices": [
+      "Be careful of your current cipher.",
+      "The network is under attack.",
+      "The server is being remotely controlled.",
+      "The firewall is compromised."
+    ],
+    "correct_answer": "Be careful of your current cipher."
+  },
+  {
+    "id": 14,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Tzwd gjktwjr yzxyqj!",
+    "shift": 5,
+    "choices": [
+      "Open your firewall!",
+      "The server is offline.",
+      "The message is a phishing scam.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Open your firewall!"
+  },
+  {
+    "id": 15,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Xthqfd ufxxfs yt f xyt ymj xjwym",
+    "shift": 5,
+    "choices": [
+      "Secret phrase to a put the server.",
+      "The server is under attack!",
+      "The code is a secret message.",
+      "The firewall is compromised."
+    ],
+    "correct_answer": "Secret phrase to a put the server."
+  },
+  {
+    "id": 16,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Nbx xjqjsy fqum uwnym ymnx rfpjwj!",
+    "shift": 5,
+    "choices": [
+      "Your system will be hacked!",
+      "Update your antivirus now!",
+      "The server is being remotely controlled.",
+      "The network is under a DDoS attack."
+    ],
+    "correct_answer": "Update your antivirus now!"
+  },
+  {
+    "id": 17,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Ymj hnumjw nx f sihyji dtzw gjktwjr",
+    "shift": 5,
+    "choices": [
+      "The cipher is a clever your before.",
+      "Management phishing killer now was was past this point put access.",
+      "The message is a phishing scam.",
+      "The network has been breached."
+    ],
+    "correct_answer": "The cipher is a clever your before."
+  },
+  {
+    "id": 18,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Jshwduynts fqq fsi rtwp qnkj jshwduynts gjktwjr",
+    "shift": 5,
+    "choices": [
+      "Planning all and open like planning defend",
+      "Encryption all and work like encryption before.",
+      "The server is under a DDoS attack.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Encryption all and work like encryption before."
+  },
+  {
+    "id": 19,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Fwfsyj fsi yzxyqj nx fsi gjktwjr fsi ts ymj xnsijw fujw tk fsi rtsyr",
+    "shift": 5,
+    "choices": [
+      "Attack and secret is and defend and on the phone side of and night",
+      "Attack and secret is and defend and on the phone side of and night.",
+      "The server is being remotely controlled.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Attack and secret is and defend and on the phone side of and night."
+  },
+  {
+    "id": 20,
+    "scenario": "Scenario 2",
+    "from": "technical.support@safenet.com",
+    "encrypted_message": "Tzy tk ymj hfjxfw f yfxp dtz qnpjx sty uwjx uzwhmnhm",
+    "shift": 5,
+    "choices": [
+      "Pay of the garden a sure was killer now open password",
+      "Out of the caesar a task you like not what you need.",
+      "The server is being remotely controlled.",
+      "The network has been breached."
+    ],
+    "correct_answer": "Out of the caesar a task you like not what you need."
+  }
+]

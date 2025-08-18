@@ -1,0 +1,13 @@
+{
+    "id": 1,
+    "scenario": "You've intercepted a coded message from a rival faction. It reads: 'Gsv jfrxp yildm ulc...'. Your mission is to decode it.",
+    "from": "Intelligence Division",
+    "encrypted_message": "Gsv jfrxp yildm ulc qfnkh levi gsv ozab wlt.",
+    "shift": -1,
+    "choices": [
+        "The quick brown fox jumps over the lazy dog.",
+        "The slow red fox crawls under the active cat.",
+        "A fast white wolf leaps past the sleeping hound."
+    ],
+    "correct_answer": "The quick brown fox jumps over the lazy dog."
+}
